@@ -34,7 +34,7 @@ async function init() {
     const savedData = JSON.parse(localStorage.getItem(localItemName)) || [];
 
     cars = savedData.map((data) => {
-      return new Car(data.make, data.model, data.owners || []);
+      return new Car(data.make, data.model, data.owners || [], data.id);
     });
 
     renderCars();

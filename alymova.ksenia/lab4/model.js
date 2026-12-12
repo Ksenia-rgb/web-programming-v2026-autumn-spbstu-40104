@@ -4,8 +4,8 @@ export class Car {
   #model;
   #owners;
 
-  constructor(make, model, owners = []) {
-    this.#id = Date.now().toString();
+  constructor(make, model, owners = [], id = Date.now().toString()) {
+    this.#id = id;
     this.#make = make;
     this.#model = model;
     this.#owners = [...new Set(owners)];
