@@ -8,7 +8,7 @@ export class Car {
     this.#id = Date.now().toString();
     this.#make = make;
     this.#model = model;
-    this.#owners = getUniqueOwners(owners);
+    this.#owners = [...new Set(owners)];
   }
 
   addOwner(owner) {
